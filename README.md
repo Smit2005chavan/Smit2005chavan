@@ -12,7 +12,6 @@
 Building practical software at the intersection of **AI/ML, data science, and security**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Smit2005chavan-181717?style=for-the-badge&logo=github)](https://github.com/Smit2005chavan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
 
 </div>
 
@@ -68,7 +67,6 @@ Backend development · APIs · Deployment workflows · Cloud-native development
 I'm interested in internships, collaborative projects, and conversations around applied AI, data science, and cybersecurity.
 
 - **GitHub:** [@Smit2005chavan](https://github.com/Smit2005chavan)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/)
 
 ---
 
