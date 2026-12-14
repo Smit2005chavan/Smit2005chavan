@@ -32,6 +32,7 @@ Building practical software at the intersection of **AI/ML, data science, and se
 | [PULSE](https://github.com/Smit2005chavan/PULSE) | Flagship project — explore the repository for its architecture, implementation, and setup. |
 | [Cloned Voice Vishing Simulation](https://github.com/Smit2005chavan/cloned-voice-vishing-sim) | Security-awareness simulation focused on understanding and educating users about voice-based social-engineering risks. |
 | [Phishing Detection ML](https://github.com/Smit2005chavan/phishing-detection-ml) | Machine-learning project exploring phishing detection. |
+| [Enterprise AI Model Risk Evaluator](https://github.com/Smit2005chavan/Expt8-MLCS-Lab) | AI ethics case study covering fairness, privacy, robustness, security, transparency, and governance. |
 | [ML Mini Project](https://github.com/Smit2005chavan/ml-mini-project) | Applied machine-learning coursework and experimentation. |
 
 ## Technical toolkit
